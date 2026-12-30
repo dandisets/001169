@@ -3,7 +3,16 @@
 # and obtained from the dandiarchive.
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.8/context.json
-about: []
+about:
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a038
+  name: decision making
+  schemaKey: GenericType
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_557b4993a0fdd
+  name: reinforcement learning
+  schemaKey: GenericType
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_5159c94667677
+  name: reward valuation
+  schemaKey: GenericType
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
